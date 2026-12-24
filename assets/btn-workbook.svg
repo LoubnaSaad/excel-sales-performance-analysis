@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 211 44" width="211" height="44" role="img" aria-label="Open the workbook" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<rect x="1" y="1" width="209" height="42" rx="21" fill="#ffffff" stroke="#217346" stroke-width="1.6"/>
+<text x="24" y="28" font-size="15" fill="#217346" font-weight="600" text-anchor="start" >Open the workbook</text>
+<path d="M181,16 L189,22 L181,28" fill="none" stroke="#217346" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><animateTransform attributeName="transform" type="translate" values="0 0;4 0;0 0" dur="1.6s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/></path>
+</svg>
