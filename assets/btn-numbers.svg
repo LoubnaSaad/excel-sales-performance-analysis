@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 158 44" width="158" height="44" role="img" aria-label="Key numbers" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<rect x="1" y="1" width="156" height="42" rx="21" fill="#ffffff" stroke="#217346" stroke-width="1.6"/>
+<text x="24" y="28" font-size="15" fill="#217346" font-weight="600" text-anchor="start" >Key numbers</text>
+<path d="M128,16 L136,22 L128,28" fill="none" stroke="#217346" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><animateTransform attributeName="transform" type="translate" values="0 0;4 0;0 0" dur="1.6s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/></path>
+</svg>
