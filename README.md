@@ -4,6 +4,8 @@
 
 **Which products, sales reps and outlets drive sales for a consumer-goods distributor, and how is the business performing against its target?** This Excel workbook answers those questions with a Power Query pipeline, a data model, DAX measures and PivotTable reports.
 
+**Skills:** Power Query, Data Model, DAX, PivotTables, sales analysis
+
 ---
 
 ## Tools
